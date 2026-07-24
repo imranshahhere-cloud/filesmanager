@@ -1,0 +1,65 @@
+/*color name*/
+h1
+{
+border:2px double blue;
+color:red
+
+}
+/* hexadecimal color */
+H2{
+Color:#0b3D91;
+}
+/*RGB colors*/
+CSS:
+H3{
+Color:Rgb(255,0,0);
+}
+
+/*background colors*/
+Body{
+Background-color:seagreen;
+}
+/*color name
+h1
+{
+Background-color:pink;
+margin-top:50px;
+margin-left:50px;
+margin-right:50px;
+margin-bottom:50px;
+}
+*/
+.info-box {
+
+background-color:pink;
+
+border: 2px solid #0B3D91;
+
+border-radius: 50px;
+  
+padding: 20px;
+  
+margin: 20px;
+
+}
+
+header
+{
+background-color:0B3D91;
+color:white;
+text-align:center;
+}
+footer{
+background-color:#222;
+color:white;
+padding:15px;
+text-align:center;
+margin-top:20px;
+}
+body{
+background-image:url("images/computer lab gct.jpeg");
+bacground-repaet:norepaet;
+background-size:cover;
+background-position:center;
+}
+
